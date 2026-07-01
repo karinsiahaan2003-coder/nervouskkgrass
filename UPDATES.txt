@@ -1,0 +1,4 @@
+Polish update prepared:
+- Added decorative CSS hooks for loading screen and lace dividers
+- Added updated commission prices section
+- Ready for adding cougar mascot assets, extra lace graphics, and portfolio images.
